@@ -1,0 +1,117 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cool Website</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:linear-gradient(
+    135deg,
+    #667eea,
+    #764ba2,
+    #ff6b6b
+    );
+
+    background-size:300% 300%;
+    animation:bgMove 8s ease infinite;
+}
+
+@keyframes bgMove{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+.card{
+    width:320px;
+    padding:30px;
+
+    background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(12px);
+
+    border:1px solid rgba(255,255,255,0.2);
+    border-radius:20px;
+
+    text-align:center;
+    color:white;
+
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float{
+    0%,100%{
+        transform:translateY(0);
+    }
+    50%{
+        transform:translateY(-15px);
+    }
+}
+
+h1{
+    margin-bottom:15px;
+}
+
+p{
+    margin-bottom:20px;
+    line-height:1.5;
+}
+
+button{
+    padding:12px 24px;
+    border:none;
+    border-radius:30px;
+    cursor:pointer;
+
+    background:white;
+    color:#764ba2;
+    font-weight:bold;
+
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.1);
+}
+
+</style>
+
+</head>
+<body>
+
+<div class="card">
+    <h1>👋 Hello bachho</h1>
+
+    <p>
+        welcome yo my first website ajj app log janenge ki tanmag ke pita ji ka naam kya hai or tanmay sach me kaisa dikhta hai
+    </p>
+
+    <button onclick="showMessage()">
+        tanmay
+    </button>
+</div>
+
+<script>
+
+function showMessage(){
+    alert("tanmay ke pita ji ka naam hai  yash mehta");
+}
+
+</script>
+
+</body>
+  </html>
